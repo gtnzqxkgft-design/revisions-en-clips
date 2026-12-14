@@ -1,0 +1,996 @@
+{
+ "subjects": [
+  {
+   "key": "conso",
+   "name": "Comportement du consommateur",
+   "clips": [
+    {
+     "n": 1,
+     "title": "La boîte noire du consommateur",
+     "file": "clips/conso/01.mp4"
+    },
+    {
+     "n": 2,
+     "title": "Les 3 étapes de la perception",
+     "file": "clips/conso/02.mp4"
+    },
+    {
+     "n": 3,
+     "title": "Les seuils sensoriels",
+     "file": "clips/conso/03.mp4"
+    },
+    {
+     "n": 4,
+     "title": "Le marketing des 5 sens",
+     "file": "clips/conso/04.mp4"
+    },
+    {
+     "n": 5,
+     "title": "Comment ton cerveau interprète",
+     "file": "clips/conso/05.mp4"
+    },
+    {
+     "n": 6,
+     "title": "Pavlov et le conditionnement classique",
+     "file": "clips/conso/06.mp4"
+    },
+    {
+     "n": 7,
+     "title": "Skinner et le conditionnement instrumental",
+     "file": "clips/conso/07.mp4"
+    },
+    {
+     "n": 8,
+     "title": "Apprendre en réfléchissant ou en imitant",
+     "file": "clips/conso/08.mp4"
+    },
+    {
+     "n": 9,
+     "title": "La mémoire du consommateur",
+     "file": "clips/conso/09.mp4"
+    },
+    {
+     "n": 10,
+     "title": "L'attitude et ses 3 composantes",
+     "file": "clips/conso/10.mp4"
+    },
+    {
+     "n": 11,
+     "title": "Les 4 fonctions de l'attitude",
+     "file": "clips/conso/11.mp4"
+    },
+    {
+     "n": 12,
+     "title": "Les attributs déterminants",
+     "file": "clips/conso/12.mp4"
+    },
+    {
+     "n": 13,
+     "title": "Compensatoire ou non compensatoire",
+     "file": "clips/conso/13.mp4"
+    },
+    {
+     "n": 14,
+     "title": "La vraie fidélité",
+     "file": "clips/conso/14.mp4"
+    },
+    {
+     "n": 15,
+     "title": "Les 5 étapes de la décision d'achat",
+     "file": "clips/conso/15.mp4"
+    },
+    {
+     "n": 16,
+     "title": "Comment un besoin se réveille",
+     "file": "clips/conso/16.mp4"
+    },
+    {
+     "n": 17,
+     "title": "Chercher l'info et le risque perçu",
+     "file": "clips/conso/17.mp4"
+    },
+    {
+     "n": 18,
+     "title": "Comparer, acheter, et après",
+     "file": "clips/conso/18.mp4"
+    },
+    {
+     "n": 19,
+     "title": "Les 3 types de décision",
+     "file": "clips/conso/19.mp4"
+    },
+    {
+     "n": 20,
+     "title": "La culture",
+     "file": "clips/conso/20.mp4"
+    },
+    {
+     "n": 21,
+     "title": "Les groupes et leurs 3 pouvoirs",
+     "file": "clips/conso/21.mp4"
+    },
+    {
+     "n": 22,
+     "title": "La famille et ses 10 rôles",
+     "file": "clips/conso/22.mp4"
+    },
+    {
+     "n": 23,
+     "title": "Classes sociales et réseaux sociaux",
+     "file": "clips/conso/23.mp4"
+    },
+    {
+     "n": 24,
+     "title": "Motivation, frein et Maslow",
+     "file": "clips/conso/24.mp4"
+    },
+    {
+     "n": 25,
+     "title": "Freud, le ça, le moi, le surmoi",
+     "file": "clips/conso/25.mp4"
+    },
+    {
+     "n": 26,
+     "title": "Les 3 types de motivation",
+     "file": "clips/conso/26.mp4"
+    },
+    {
+     "n": 27,
+     "title": "Fort ou faible impliqué",
+     "file": "clips/conso/27.mp4"
+    },
+    {
+     "n": 28,
+     "title": "Le format du partiel",
+     "file": "clips/conso/28.mp4"
+    },
+    {
+     "n": 29,
+     "title": "Analyser une publicité",
+     "file": "clips/conso/29.mp4"
+    },
+    {
+     "n": 30,
+     "title": "Freins, motivations, variables",
+     "file": "clips/conso/30.mp4"
+    }
+   ]
+  },
+  {
+   "key": "edm",
+   "name": "Étude de marché",
+   "clips": [
+    {
+     "n": 1,
+     "title": "Problème managérial et problématique",
+     "file": "clips/edm/01.mp4"
+    },
+    {
+     "n": 2,
+     "title": "Les 4 critères d'une problématique",
+     "file": "clips/edm/02.mp4"
+    },
+    {
+     "n": 3,
+     "title": "La problématique de La Canopée",
+     "file": "clips/edm/03.mp4"
+    },
+    {
+     "n": 4,
+     "title": "L'entonnoir des études",
+     "file": "clips/edm/04.mp4"
+    },
+    {
+     "n": 5,
+     "title": "4 outils et 3 questions pour choisir",
+     "file": "clips/edm/05.mp4"
+    },
+    {
+     "n": 6,
+     "title": "Entretien, focus group et expert",
+     "file": "clips/edm/06.mp4"
+    },
+    {
+     "n": 7,
+     "title": "Quel outil pour quelle question",
+     "file": "clips/edm/07.mp4"
+    },
+    {
+     "n": 8,
+     "title": "Triangulation et choix des outils",
+     "file": "clips/edm/08.mp4"
+    },
+    {
+     "n": 9,
+     "title": "Diversité et saturation",
+     "file": "clips/edm/09.mp4"
+    },
+    {
+     "n": 10,
+     "title": "Le plan d'échantillonnage Canopée",
+     "file": "clips/edm/10.mp4"
+    },
+    {
+     "n": 11,
+     "title": "Préparer l'étude et le guide",
+     "file": "clips/edm/11.mp4"
+    },
+    {
+     "n": 12,
+     "title": "Poser de vraies questions ouvertes",
+     "file": "clips/edm/12.mp4"
+    },
+    {
+     "n": 13,
+     "title": "Posture, relances et pièges",
+     "file": "clips/edm/13.mp4"
+    },
+    {
+     "n": 14,
+     "title": "Du terrain au rapport en 6 étapes",
+     "file": "clips/edm/14.mp4"
+    },
+    {
+     "n": 15,
+     "title": "Verbatim, code, catégorie, thème",
+     "file": "clips/edm/15.mp4"
+    },
+    {
+     "n": 16,
+     "title": "Les 3 niveaux de codage",
+     "file": "clips/edm/16.mp4"
+    },
+    {
+     "n": 17,
+     "title": "Analyse verticale ou horizontale",
+     "file": "clips/edm/17.mp4"
+    },
+    {
+     "n": 18,
+     "title": "Un sujet n'est pas un thème",
+     "file": "clips/edm/18.mp4"
+    },
+    {
+     "n": 19,
+     "title": "Les 6 phases de l'analyse thématique",
+     "file": "clips/edm/19.mp4"
+    },
+    {
+     "n": 20,
+     "title": "Robustesse et visuels du rapport",
+     "file": "clips/edm/20.mp4"
+    },
+    {
+     "n": 21,
+     "title": "Structure du rapport et citations",
+     "file": "clips/edm/21.mp4"
+    },
+    {
+     "n": 22,
+     "title": "Des recommandations qui tiennent",
+     "file": "clips/edm/22.mp4"
+    },
+    {
+     "n": 23,
+     "title": "Partiel Q1 la problématique",
+     "file": "clips/edm/23.mp4"
+    },
+    {
+     "n": 24,
+     "title": "Partiel Q2 la méthode qualitative",
+     "file": "clips/edm/24.mp4"
+    },
+    {
+     "n": 25,
+     "title": "Partiel Q3 le guide d'entretien",
+     "file": "clips/edm/25.mp4"
+    },
+    {
+     "n": 26,
+     "title": "Partiel Q4 autre méthode ou codage",
+     "file": "clips/edm/26.mp4"
+    }
+   ]
+  },
+  {
+   "key": "co",
+   "name": "Comportement organisationnel",
+   "clips": [
+    {
+     "n": 1,
+     "title": "Le cadre du cours en un coup d'œil",
+     "file": "clips/co/01.mp4"
+    },
+    {
+     "n": 2,
+     "title": "Qu'est-ce qu'une émotion",
+     "file": "clips/co/02.mp4"
+    },
+    {
+     "n": 3,
+     "title": "L'intelligence émotionnelle",
+     "file": "clips/co/03.mp4"
+    },
+    {
+     "n": 4,
+     "title": "Penser ses émotions avec des mots",
+     "file": "clips/co/04.mp4"
+    },
+    {
+     "n": 5,
+     "title": "La pyramide de Maslow au travail",
+     "file": "clips/co/05.mp4"
+    },
+    {
+     "n": 6,
+     "title": "Herzberg, McGregor, Deci et Ryan",
+     "file": "clips/co/06.mp4"
+    },
+    {
+     "n": 7,
+     "title": "Vroom, Adams et Locke",
+     "file": "clips/co/07.mp4"
+    },
+    {
+     "n": 8,
+     "title": "Les Big Five et leur mesure",
+     "file": "clips/co/08.mp4"
+    },
+    {
+     "n": 9,
+     "title": "Les 3 erreurs des recruteurs",
+     "file": "clips/co/09.mp4"
+    },
+    {
+     "n": 10,
+     "title": "Les biais des candidats",
+     "file": "clips/co/10.mp4"
+    },
+    {
+     "n": 11,
+     "title": "Obsessionnel ou passif-agressif",
+     "file": "clips/co/11.mp4"
+    },
+    {
+     "n": 12,
+     "title": "Personnalité ou compétence Vineos",
+     "file": "clips/co/12.mp4"
+    },
+    {
+     "n": 13,
+     "title": "Décider, c'est plus que réfléchir",
+     "file": "clips/co/13.mp4"
+    },
+    {
+     "n": 14,
+     "title": "Sherif, Lewin, Asch et Zimbardo",
+     "file": "clips/co/14.mp4"
+    },
+    {
+     "n": 15,
+     "title": "Quand le groupe se radicalise",
+     "file": "clips/co/15.mp4"
+    },
+    {
+     "n": 16,
+     "title": "La rationalité limitée en pratique",
+     "file": "clips/co/16.mp4"
+    },
+    {
+     "n": 17,
+     "title": "Comment passer de A à B",
+     "file": "clips/co/17.mp4"
+    },
+    {
+     "n": 18,
+     "title": "La bureaucratie est-elle le mal",
+     "file": "clips/co/18.mp4"
+    },
+    {
+     "n": 19,
+     "title": "Pouvoir de, pouvoir sur",
+     "file": "clips/co/19.mp4"
+    },
+    {
+     "n": 20,
+     "title": "Les 4 sources de pouvoir",
+     "file": "clips/co/20.mp4"
+    },
+    {
+     "n": 21,
+     "title": "La ruse, arme du plus faible",
+     "file": "clips/co/21.mp4"
+    },
+    {
+     "n": 22,
+     "title": "Le cas Seita",
+     "file": "clips/co/22.mp4"
+    },
+    {
+     "n": 23,
+     "title": "Statut, rôle et le cas Artès",
+     "file": "clips/co/23.mp4"
+    },
+    {
+     "n": 24,
+     "title": "Les 5 composantes de Mintzberg",
+     "file": "clips/co/24.mp4"
+    },
+    {
+     "n": 25,
+     "title": "5 mécanismes, 5 configurations",
+     "file": "clips/co/25.mp4"
+    },
+    {
+     "n": 26,
+     "title": "Qu'est-ce qu'un RH selon Mintzberg",
+     "file": "clips/co/26.mp4"
+    },
+    {
+     "n": 27,
+     "title": "Manager ou leader",
+     "file": "clips/co/27.mp4"
+    },
+    {
+     "n": 28,
+     "title": "Traits et 5 pratiques du leader",
+     "file": "clips/co/28.mp4"
+    },
+    {
+     "n": 29,
+     "title": "La grille de Blake et Mouton",
+     "file": "clips/co/29.mp4"
+    },
+    {
+     "n": 30,
+     "title": "Quel leader pour quelle situation",
+     "file": "clips/co/30.mp4"
+    },
+    {
+     "n": 31,
+     "title": "Le mythe du leader inné",
+     "file": "clips/co/31.mp4"
+    },
+    {
+     "n": 32,
+     "title": "Les 4 basiques du manager",
+     "file": "clips/co/32.mp4"
+    },
+    {
+     "n": 33,
+     "title": "Pourquoi le travail réel dérive",
+     "file": "clips/co/33.mp4"
+    },
+    {
+     "n": 34,
+     "title": "Travail ou activité",
+     "file": "clips/co/34.mp4"
+    },
+    {
+     "n": 35,
+     "title": "Les chefs face aux transgressions",
+     "file": "clips/co/35.mp4"
+    },
+    {
+     "n": 36,
+     "title": "La résistance au changement",
+     "file": "clips/co/36.mp4"
+    },
+    {
+     "n": 37,
+     "title": "Activisme mesuré et sensemaking",
+     "file": "clips/co/37.mp4"
+    },
+    {
+     "n": 38,
+     "title": "Armel avant et après le rachat",
+     "file": "clips/co/38.mp4"
+    },
+    {
+     "n": 39,
+     "title": "Lire le cas Armel avec la grille",
+     "file": "clips/co/39.mp4"
+    },
+    {
+     "n": 40,
+     "title": "Le plan type de l'étude de cas",
+     "file": "clips/co/40.mp4"
+    },
+    {
+     "n": 41,
+     "title": "Les cas et textes à citer",
+     "file": "clips/co/41.mp4"
+    }
+   ]
+  },
+  {
+   "key": "eco",
+   "name": "Économie appliquée",
+   "clips": [
+    {
+     "n": 1,
+     "title": "Le paradoxe de l'espace",
+     "file": "clips/eco/01.mp4"
+    },
+    {
+     "n": 2,
+     "title": "Von Thünen, Weber et Smith",
+     "file": "clips/eco/02.mp4"
+    },
+    {
+     "n": 3,
+     "title": "Marshall, Becattini et Perroux",
+     "file": "clips/eco/03.mp4"
+    },
+    {
+     "n": 4,
+     "title": "Mondialisation et centre-périphérie",
+     "file": "clips/eco/04.mp4"
+    },
+    {
+     "n": 5,
+     "title": "Les conclusions de Krugman",
+     "file": "clips/eco/05.mp4"
+    },
+    {
+     "n": 6,
+     "title": "Région ou territoire",
+     "file": "clips/eco/06.mp4"
+    },
+    {
+     "n": 7,
+     "title": "Les trois types de clusters",
+     "file": "clips/eco/07.mp4"
+    },
+    {
+     "n": 8,
+     "title": "Le pôle de croissance de Perroux",
+     "file": "clips/eco/08.mp4"
+    },
+    {
+     "n": 9,
+     "title": "Cluster et pôle de compétitivité",
+     "file": "clips/eco/09.mp4"
+    },
+    {
+     "n": 10,
+     "title": "Trois notions à ne pas confondre",
+     "file": "clips/eco/10.mp4"
+    },
+    {
+     "n": 11,
+     "title": "Les 4 rôles des intermédiaires",
+     "file": "clips/eco/11.mp4"
+    },
+    {
+     "n": 12,
+     "title": "Les 5 formes de proximité",
+     "file": "clips/eco/12.mp4"
+    },
+    {
+     "n": 13,
+     "title": "Deux modèles de développement",
+     "file": "clips/eco/13.mp4"
+    },
+    {
+     "n": 14,
+     "title": "La base économique de Davezies",
+     "file": "clips/eco/14.mp4"
+    },
+    {
+     "n": 15,
+     "title": "Attirer le revenu, pas l'activité",
+     "file": "clips/eco/15.mp4"
+    },
+    {
+     "n": 16,
+     "title": "Où s'installe une entreprise",
+     "file": "clips/eco/16.mp4"
+    },
+    {
+     "n": 17,
+     "title": "Fiscalité, compétitivité, attractivité",
+     "file": "clips/eco/17.mp4"
+    },
+    {
+     "n": 18,
+     "title": "Disparités européennes et NUTS",
+     "file": "clips/eco/18.mp4"
+    },
+    {
+     "n": 19,
+     "title": "Cohésion et Smart Specialisation",
+     "file": "clips/eco/19.mp4"
+    },
+    {
+     "n": 20,
+     "title": "La S3 en Normandie",
+     "file": "clips/eco/20.mp4"
+    },
+    {
+     "n": 21,
+     "title": "Ce qu'il faut retenir du cours",
+     "file": "clips/eco/21.mp4"
+    },
+    {
+     "n": 22,
+     "title": "Le format de l'examen",
+     "file": "clips/eco/22.mp4"
+    },
+    {
+     "n": 23,
+     "title": "Les 7 notions qui reviennent",
+     "file": "clips/eco/23.mp4"
+    },
+    {
+     "n": 24,
+     "title": "Démarche scientifique et région",
+     "file": "clips/eco/24.mp4"
+    },
+    {
+     "n": 25,
+     "title": "Induction, abduction, déduction",
+     "file": "clips/eco/25.mp4"
+    },
+    {
+     "n": 26,
+     "title": "L'étude de cas en 5 étapes",
+     "file": "clips/eco/26.mp4"
+    }
+   ]
+  },
+  {
+   "key": "rse",
+   "name": "Économie alternative",
+   "clips": [
+    {
+     "n": 1,
+     "title": "Des catastrophes au Club de Rome",
+     "file": "clips/rse/01.mp4"
+    },
+    {
+     "n": 2,
+     "title": "La définition de Brundtland",
+     "file": "clips/rse/02.mp4"
+    },
+    {
+     "n": 3,
+     "title": "De Rio à l'Accord de Paris",
+     "file": "clips/rse/03.mp4"
+    },
+    {
+     "n": 4,
+     "title": "Parties prenantes et acteurs du DD",
+     "file": "clips/rse/04.mp4"
+    },
+    {
+     "n": 5,
+     "title": "Trade not Aid",
+     "file": "clips/rse/05.mp4"
+    },
+    {
+     "n": 6,
+     "title": "Le commerce équitable en pratique",
+     "file": "clips/rse/06.mp4"
+    },
+    {
+     "n": 7,
+     "title": "Le Nord-Nord et les chiffres clés",
+     "file": "clips/rse/07.mp4"
+    },
+    {
+     "n": 8,
+     "title": "Le Green Business et ses principes",
+     "file": "clips/rse/08.mp4"
+    },
+    {
+     "n": 9,
+     "title": "Océan rouge, océan bleu",
+     "file": "clips/rse/09.mp4"
+    },
+    {
+     "n": 10,
+     "title": "Les 10 marchés du Green Business",
+     "file": "clips/rse/10.mp4"
+    },
+    {
+     "n": 11,
+     "title": "Les entreprises face à l'environnement",
+     "file": "clips/rse/11.mp4"
+    },
+    {
+     "n": 12,
+     "title": "Green Business, tout n'est pas rose",
+     "file": "clips/rse/12.mp4"
+    },
+    {
+     "n": 13,
+     "title": "Qu'est-ce que la RSE",
+     "file": "clips/rse/13.mp4"
+    },
+    {
+     "n": 14,
+     "title": "ISO 9001, 14001 et 45001",
+     "file": "clips/rse/14.mp4"
+    },
+    {
+     "n": 15,
+     "title": "ISO 26000 et la communication DD",
+     "file": "clips/rse/15.mp4"
+    },
+    {
+     "n": 16,
+     "title": "Pourquoi se lancer dans la RSE",
+     "file": "clips/rse/16.mp4"
+    },
+    {
+     "n": 17,
+     "title": "Du cadre légal à la RSE stratégique",
+     "file": "clips/rse/17.mp4"
+    },
+    {
+     "n": 18,
+     "title": "L'économie circulaire",
+     "file": "clips/rse/18.mp4"
+    },
+    {
+     "n": 19,
+     "title": "Fonctionnalité et économie collaborative",
+     "file": "clips/rse/19.mp4"
+    },
+    {
+     "n": 20,
+     "title": "ISR et finance verte",
+     "file": "clips/rse/20.mp4"
+    },
+    {
+     "n": 21,
+     "title": "Les métiers de l'économie alternative",
+     "file": "clips/rse/21.mp4"
+    },
+    {
+     "n": 22,
+     "title": "Ce qui est tombé aux partiels",
+     "file": "clips/rse/22.mp4"
+    },
+    {
+     "n": 23,
+     "title": "La méthode de la dissertation",
+     "file": "clips/rse/23.mp4"
+    },
+    {
+     "n": 24,
+     "title": "Les réponses QCM récurrentes",
+     "file": "clips/rse/24.mp4"
+    },
+    {
+     "n": 25,
+     "title": "Le cours et le travail de groupe",
+     "file": "clips/rse/25.mp4"
+    },
+    {
+     "n": 26,
+     "title": "Réponse type de la note stratégique",
+     "file": "clips/rse/26.mp4"
+    },
+    {
+     "n": 27,
+     "title": "Réponse type sur l'agroalimentaire",
+     "file": "clips/rse/27.mp4"
+    },
+    {
+     "n": 28,
+     "title": "Réponse type e-commerce et plan à copier",
+     "file": "clips/rse/28.mp4"
+    }
+   ]
+  },
+  {
+   "key": "psc",
+   "name": "Pensées stratégiques",
+   "clips": [
+    {
+     "n": 1,
+     "title": "Le partiel en quatre questions",
+     "file": "clips/psc/01.mp4"
+    },
+    {
+     "n": 2,
+     "title": "Rédiger une réponse en quatre temps",
+     "file": "clips/psc/02.mp4"
+    },
+    {
+     "n": 3,
+     "title": "Orient contre Occident",
+     "file": "clips/psc/03.mp4"
+    },
+    {
+     "n": 4,
+     "title": "Sun Zi, vaincre sans combattre",
+     "file": "clips/psc/04.mp4"
+    },
+    {
+     "n": 5,
+     "title": "Les stratagèmes pour tromper",
+     "file": "clips/psc/05.mp4"
+    },
+    {
+     "n": 6,
+     "title": "Les stratagèmes d'alliés et de sacrifice",
+     "file": "clips/psc/06.mp4"
+    },
+    {
+     "n": 7,
+     "title": "Les stratagèmes pour esquiver et fuir",
+     "file": "clips/psc/07.mp4"
+    },
+    {
+     "n": 8,
+     "title": "Musashi, du duel à la bataille",
+     "file": "clips/psc/08.mp4"
+    },
+    {
+     "n": 9,
+     "title": "Yagyû, la feinte et l'esprit libre",
+     "file": "clips/psc/09.mp4"
+    },
+    {
+     "n": 10,
+     "title": "Machiavel, la prudence du Prince",
+     "file": "clips/psc/10.mp4"
+    },
+    {
+     "n": 11,
+     "title": "Clausewitz, la guerre et la politique",
+     "file": "clips/psc/11.mp4"
+    },
+    {
+     "n": 12,
+     "title": "Thermopyles et Fortitude",
+     "file": "clips/psc/12.mp4"
+    },
+    {
+     "n": 13,
+     "title": "L'affaire Ghosn lue en stratège",
+     "file": "clips/psc/13.mp4"
+    },
+    {
+     "n": 14,
+     "title": "Repérer les alliances",
+     "file": "clips/psc/14.mp4"
+    },
+    {
+     "n": 15,
+     "title": "Repérer les ressources",
+     "file": "clips/psc/15.mp4"
+    },
+    {
+     "n": 16,
+     "title": "Repérer le vrai vainqueur",
+     "file": "clips/psc/16.mp4"
+    },
+    {
+     "n": 17,
+     "title": "Repérer le faible qui s'en sort",
+     "file": "clips/psc/17.mp4"
+    },
+    {
+     "n": 18,
+     "title": "Repérer la ruse et le renseignement",
+     "file": "clips/psc/18.mp4"
+    },
+    {
+     "n": 19,
+     "title": "Repérer les erreurs du chef",
+     "file": "clips/psc/19.mp4"
+    }
+   ]
+  },
+  {
+   "key": "strat",
+   "name": "Stratégie",
+   "clips": [
+    {
+     "n": 1,
+     "title": "L'examen et les 7 étapes",
+     "file": "clips/strat/01.mp4"
+    },
+    {
+     "n": 2,
+     "title": "Écrire une réponse en D-A-C",
+     "file": "clips/strat/02.mp4"
+    },
+    {
+     "n": 3,
+     "title": "Ce qui rend une décision stratégique",
+     "file": "clips/strat/03.mp4"
+    },
+    {
+     "n": 4,
+     "title": "PESTEL et scénarios",
+     "file": "clips/strat/04.mp4"
+    },
+    {
+     "n": 5,
+     "title": "Rivalité, clients, fournisseurs",
+     "file": "clips/strat/05.mp4"
+    },
+    {
+     "n": 6,
+     "title": "Substituts, entrants et État",
+     "file": "clips/strat/06.mp4"
+    },
+    {
+     "n": 7,
+     "title": "Les groupes stratégiques",
+     "file": "clips/strat/07.mp4"
+    },
+    {
+     "n": 8,
+     "title": "Chaîne de valeur et DAS",
+     "file": "clips/strat/08.mp4"
+    },
+    {
+     "n": 9,
+     "title": "Ressources, compétences et VRIO",
+     "file": "clips/strat/09.mp4"
+    },
+    {
+     "n": 10,
+     "title": "Les stratégies génériques de Porter",
+     "file": "clips/strat/10.mp4"
+    },
+    {
+     "n": 11,
+     "title": "L'horloge stratégique",
+     "file": "clips/strat/11.mp4"
+    },
+    {
+     "n": 12,
+     "title": "L'océan bleu",
+     "file": "clips/strat/12.mp4"
+    },
+    {
+     "n": 13,
+     "title": "Business model et plateformes",
+     "file": "clips/strat/13.mp4"
+    },
+    {
+     "n": 14,
+     "title": "Diversifier ou recentrer",
+     "file": "clips/strat/14.mp4"
+    },
+    {
+     "n": 15,
+     "title": "La matrice BCG",
+     "file": "clips/strat/15.mp4"
+    },
+    {
+     "n": 16,
+     "title": "Innover, pionnier ou suiveur",
+     "file": "clips/strat/16.mp4"
+    },
+    {
+     "n": 17,
+     "title": "Les stratégies internationales",
+     "file": "clips/strat/17.mp4"
+    },
+    {
+     "n": 18,
+     "title": "Racheter, s'allier ou faire seul",
+     "file": "clips/strat/18.mp4"
+    },
+    {
+     "n": 19,
+     "title": "Du besoin au bon outil, le secteur",
+     "file": "clips/strat/19.mp4"
+    },
+    {
+     "n": 20,
+     "title": "Zodiac, Danone et Indusa",
+     "file": "clips/strat/20.mp4"
+    }
+   ]
+  }
+ ]
+}
