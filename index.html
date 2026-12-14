@@ -6,6 +6,11 @@
 <meta name="robots" content="noindex">
 <title>Révisions en clips</title>
 <meta name="description" content="Des clips d'une minute pour réviser, triés par matière et numérotés dans l'ordre.">
+<meta property="og:title" content="Révisions en clips">
+<meta property="og:description" content="190 clips d'une minute pour réviser, triés par matière et numérotés dans l'ordre.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FBF6EA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23FFE45C'/%3E%3Cpath d='M38 28v44l36-22z' fill='%231F2430'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Caveat:wght@700&display=swap" rel="stylesheet">
@@ -76,7 +81,7 @@ h1:focus { outline: none; }
   width: min(100%, calc(64dvh * 9 / 16)); margin: 0 auto; aspect-ratio: 9 / 16; background: #14161C;
   border: 2px solid var(--ink); border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 var(--ink);
 }
-@media (min-width: 900px) { .screen { width: 100%; } }
+@media (min-width: 900px) { .screen { width: min(100%, calc((100dvh - 240px) * 9 / 16)); } }
 .screen video { width: 100%; height: 100%; display: block; object-fit: contain; background: #14161C; }
 .now { margin: 14px 0 10px; text-align: center; }
 .now .num { font-family: var(--hand); font-size: 24px; color: var(--blue); line-height: 1; }
